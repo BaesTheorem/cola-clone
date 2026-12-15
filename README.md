@@ -6,7 +6,7 @@ The formula is version 111C from the YouTuber LabCoatz, who spent about a year o
 
 This is not Coca-Cola's secret formula. Coke has never published that, and it uses a decocainized coca leaf extract you can't legally buy. Tea tree oil and fenchol stand in for the coca leaf. Coca-Cola is a trademark of The Coca-Cola Company, which has nothing to do with this repo.
 
-`recipe.json` has the same recipe in machine-readable form.
+`recipe.json` has the same recipe in machine-readable form. [SOURCING.md](SOURCING.md) covers where to buy the phosphoric acid and fenchol, which are the two ingredients you can't find in a store.
 
 ## How it works
 
@@ -63,6 +63,7 @@ At 10 mL of B per liter, the soda has about 97 mg of caffeine per liter, or 34 m
 
 - For glass-bottle Mexican Coke, add more lime oil.
 - Nothing replaces fenchol. Basil doesn't contain a useful amount of it, whatever Wikipedia says. It smells musty and earthy on its own.
+- Fenchol melts at 35 to 40 °C, so it's a solid at room temperature. Weigh it (about 0.57 g for the full batch) or melt the vial in hot water before you pipette.
 - There's no "food grade" standard for essential oils, so buy oils sold as pure. LabCoatz used NOW and Aura Cacia. The [Hackerspace Nijmegen build log](https://hackerspacenijmegen.nl/Projects:Making_cola) lists every brand they bought.
 - The small amounts in solution A need a micropipette or at least a 1 mL syringe. A 0.01 g scale covers the caffeine and tannin.
 - Vegan, apart from one thing to check: US cane sugar is sometimes filtered through bone char. Beet sugar avoids it.
