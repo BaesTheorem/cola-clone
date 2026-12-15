@@ -1,0 +1,115 @@
+{
+  "title": "cola-clone (LabCoatz v111C)",
+  "serves": "1 liter of soda per batch (the concentrates last for ~100 L)",
+  "time": {
+    "prep": "30 min",
+    "total": "30 min"
+  },
+  "ingredients": [
+    {
+      "group": "Flavor solution A (oil mix, alcohol-based)",
+      "items": [
+        "45.8 mL lemon oil",
+        "36.5 mL lime oil",
+        "8 mL tea tree oil (Australian tea tree, Melaleuca alternifolia)",
+        "4.5 mL cassia cinnamon oil",
+        "2.7 mL nutmeg oil",
+        "1.2 mL sweet orange oil",
+        "0.7 mL coriander oil",
+        "0.6 mL alpha-fenchol (over 90% pure, no substitute)",
+        "Food-grade 95% alcohol, to make 1 L"
+      ]
+    },
+    {
+      "group": "Flavor solution B (water-based)",
+      "items": [
+        "185 mL Durkee caramel color (or 320 mL Shanks caramel color)",
+        "150 g food-grade vegetable glycerin",
+        "43 mL 85% phosphoric acid",
+        "10 g wine tannin",
+        "9.65 g caffeine",
+        "10 mL 5% vinegar",
+        "10 mL vanilla extract (or 0.95 g/L vanillin solution)",
+        "Water, to make 1 L"
+      ]
+    },
+    {
+      "group": "Per liter of soda",
+      "items": [
+        "104 g sugar",
+        "Water, minimum volume to dissolve the sugar",
+        "Cold carbonated water, to make 1 L"
+      ]
+    }
+  ],
+  "steps": [
+    "Wear gloves and eye protection. Concentrated phosphoric acid is mildly corrosive, and the undiluted essential oils are irritants or toxic.",
+    "Mix the lemon, lime, tea tree, cassia, nutmeg, orange and coriander oils with the fenchol. This makes approximately 100 mL of oil mix.",
+    "Measure 20 mL of the oil mix and dilute it to 1 L with the 95% alcohol. This is flavor solution A. Keep the remainder of the oil mix sealed for later batches.",
+    "Combine the caramel color, glycerin, phosphoric acid, tannin, caffeine, vinegar and vanilla. Dilute to 1 L with water. This is flavor solution B.",
+    "For each liter of soda, dissolve 104 g sugar in the minimum volume of water.",
+    "Add 1 mL of solution A and 10 mL of solution B to the syrup. Top off to 1 L with cold carbonated water and stir gently."
+  ],
+  "notes": "Quantities are the 'current recipe' from the video description, which replaced the on-screen values: 10 g tannin, 150 g glycerin, 43 mL phosphoric acid, and 185 mL Durkee caramel color in place of 320 mL Shanks (Durkee is much stronger, and Shanks is no longer easy to find). For glass-bottle Mexican Coke, add more lime oil to the final mix. Fenchol has no substitute, and basil does not contain a…",
+  "cfe": {
+    "before": [
+      "Put on gloves and eye protection"
+    ],
+    "ops": [
+      {
+        "op": "mix oils",
+        "in": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "name": "oil mix"
+      },
+      {
+        "op": "dilute 20 mL to 1 L",
+        "in": [
+          "@0",
+          8
+        ],
+        "name": "Solution A"
+      },
+      {
+        "op": "combine, dilute to 1 L",
+        "in": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "name": "Solution B"
+      },
+      {
+        "op": "dissolve",
+        "in": [
+          17,
+          18
+        ],
+        "name": "syrup"
+      },
+      {
+        "op": "add 1 mL A + 10 mL B, top off to 1 L",
+        "in": [
+          "@3",
+          "@1",
+          "@2",
+          19
+        ]
+      }
+    ]
+  },
+  "source": "https://www.youtube.com/watch?v=TDkH3EbWTYc"
+}
